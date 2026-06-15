@@ -1,0 +1,5 @@
+com\example\ordermanagement\repository\CustomerRepository.class
+com\example\ordermanagement\service\CustomerService.class
+com\example\ordermanagement\OrdermanagementApplication.class
+com\example\ordermanagement\entity\Order.class
+com\example\ordermanagement\entity\Customer.class
